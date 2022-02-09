@@ -8,10 +8,10 @@ Welcome to the ft_irc documentation.
 
 ### Creating a Server
 
-* [Creating a Server]()
-  * [Getting Started]()
-  * [Avaliable Commands]()
-  * [Installing Plugins]()
+* [Creating a Server](https://github.com/MauriceNDS/ft_irc/wiki/Creating-a-Server)
+  * [Getting Started](https://github.com/MauriceNDS/ft_irc/wiki/Server%3A-Getting-Started)
+  * [Avaliable Commands](https://github.com/MauriceNDS/ft_irc/wiki/Server%3A-Avaliable-Commands)
+  * [Installing Plugins](https://github.com/MauriceNDS/ft_irc/wiki/Server%3A-Installing-Plugins)
 
 ### Creating Plugins
 

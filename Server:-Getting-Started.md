@@ -1,5 +1,3 @@
-# Getting Started
-
 ft_irc is avaliable only on macOS and Linux.
 
 ## Downloading ft_irc
