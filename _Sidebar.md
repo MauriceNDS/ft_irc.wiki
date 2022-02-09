@@ -1,13 +1,9 @@
 [Home]()
 
-***
-
 * [Creating a Server]()
   * [Getting Started]()
   * [Avaliable Commands]()
   * [Installing Plugins]()
-
-***
 
 * [Creating Plugins]()
   * [Getting Started]()
@@ -19,5 +15,3 @@
   * [Users]()
   * [Middlewares]()
   * [Plugin Commands]()
-
-***
