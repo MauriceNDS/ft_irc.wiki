@@ -1,7 +1,7 @@
 [Home]()
 
-* [Creating a Server]()
-  * [Getting Started]()
+* [Creating a Server](Creating-a-Server)
+  * [Getting Started](Creating-a-Server:-Getting-Started)
   * [Avaliable Commands]()
   * [Installing Plugins]()
 
