@@ -1,0 +1,2 @@
+This is the main class of your plugin. The default generated template store the `irc` instance in a variable.\
+It uses the `construct` function instead of the constructor. More informations on the [plugin lifecycle](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Plugin-Lifecycle) page.
