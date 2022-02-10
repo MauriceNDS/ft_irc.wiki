@@ -11,3 +11,4 @@ This section explain how to create your own ft_irc plugins.
 * [Users](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Users)
 * [Middlewares](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Middlewares)
 * [Plugin Commands](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Plugin-Commands)
+* [Plugins Communication](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Plugins-Communication)
