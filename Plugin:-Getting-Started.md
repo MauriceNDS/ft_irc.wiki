@@ -13,8 +13,8 @@ It's placed on the top of the `main.cpp` file and will define the mandatory valu
 It's really easy to use it:\
 `PLUGIN({main}, {plugin_id})`
 
-> {main}:
+> `{main}`:\
 >   It's the main class of your plugin. It should inherit `api/Plugin`.
 
-> {plugin_id}:
+> `{plugin_id}`:\
 >   It's the id of your plugin. It should contains more than 3 lowercase characters, `.` or `_`.
