@@ -1,0 +1,1 @@
+A "command sender" is a class that implements two functions, inherited from `CommandSender`: `getSenderName()` and `send(const string& message)`.
