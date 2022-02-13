@@ -2,7 +2,8 @@
 
 ## Introduction
 
-Welcome to the ft_irc documentation.
+Welcome to the ft_irc documentation.\
+We invite you to add any documentation you find necessary.
 
 ## Contents
 
