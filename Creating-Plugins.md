@@ -9,6 +9,7 @@ This section explain how to create your own ft_irc plugins.
 * [CommandSenders](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-CommandSenders)
 * [Clients](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Clients)
 * [Users](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Users)
+* [Groups](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Groups)
 * [Middlewares](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Middlewares)
 * [Plugin Commands](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Plugin-Commands)
 * [Plugins Communication](https://github.com/MauriceNDS/ft_irc/wiki/Plugin%3A-Plugins-Communication)
